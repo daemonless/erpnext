@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:21:56Z",
+  "generated": "2026-12-09T15:59:05Z",
   "image": "erpnext",
   "tags": {
     "latest": {
-      "app_version": "15.128.0",
+      "app_version": "15.129.0",
       "arch": "amd64",
-      "generated": "2026-12-03T10:18:14Z",
+      "generated": "2026-12-09T15:55:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -287,7 +287,7 @@
               "APACHE20"
             ],
             "name": "aws-c-auth",
-            "version": "1.0.4"
+            "version": "1.1.0"
           },
           {
             "licenses": [
@@ -301,7 +301,7 @@
               "APACHE20"
             ],
             "name": "aws-c-common",
-            "version": "1.0.5,1"
+            "version": "1.0.6,1"
           },
           {
             "licenses": [
@@ -322,7 +322,7 @@
               "APACHE20"
             ],
             "name": "aws-c-http",
-            "version": "1.3.0"
+            "version": "1.3.1"
           },
           {
             "licenses": [
@@ -336,7 +336,7 @@
               "APACHE20"
             ],
             "name": "aws-c-mqtt",
-            "version": "1.1.3"
+            "version": "1.1.4"
           },
           {
             "licenses": [
@@ -364,14 +364,14 @@
               "APACHE20"
             ],
             "name": "aws-crt-cpp",
-            "version": "0.44.4"
+            "version": "0.44.6"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "aws-sdk-cpp",
-            "version": "1.11.929"
+            "version": "1.11.939"
           },
           {
             "licenses": [
@@ -523,7 +523,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -640,7 +640,7 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
@@ -686,7 +686,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -1160,7 +1160,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1345,7 +1345,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-lxml",
-            "version": "6.1.3_1"
+            "version": "6.2.1"
           },
           {
             "licenses": [
@@ -2484,7 +2484,7 @@
           {
             "name": "engine.io",
             "purl": "",
-            "version": "6.6.11"
+            "version": "6.6.13"
           },
           {
             "name": "engine.io-client",
@@ -4237,7 +4237,7 @@
           {
             "name": "erpnext",
             "purl": "",
-            "version": "15.128.0"
+            "version": "15.129.0"
           },
           {
             "name": "et_xmlfile",
@@ -4257,7 +4257,7 @@
           {
             "name": "filelock",
             "purl": "",
-            "version": "4.2.12"
+            "version": "4.3.3"
           },
           {
             "name": "filetype",
@@ -4272,7 +4272,7 @@
           {
             "name": "frappe",
             "purl": "",
-            "version": "15.129.0"
+            "version": "15.130.1"
           },
           {
             "name": "frappe-bench",
@@ -4287,7 +4287,7 @@
           {
             "name": "google-api-core",
             "purl": "",
-            "version": "2.45.0"
+            "version": "2.46.0"
           },
           {
             "name": "google-api-python-client",
@@ -4332,7 +4332,7 @@
           {
             "name": "holidays",
             "purl": "",
-            "version": "0.110"
+            "version": "0.109"
           },
           {
             "name": "honcho",
@@ -4387,7 +4387,7 @@
           {
             "name": "jedi",
             "purl": "",
-            "version": "0.20.1"
+            "version": "0.20.2"
           },
           {
             "name": "jmespath",
@@ -4402,7 +4402,7 @@
           {
             "name": "lxml",
             "purl": "",
-            "version": "6.1.3"
+            "version": "6.2.1"
           },
           {
             "name": "markdown2",
@@ -4492,7 +4492,7 @@
           {
             "name": "opentelemetry-api",
             "purl": "",
-            "version": "1.45.3"
+            "version": "1.46.1"
           },
           {
             "name": "packaging",
@@ -4507,7 +4507,7 @@
           {
             "name": "parso",
             "purl": "",
-            "version": "0.8.7"
+            "version": "0.8.8"
           },
           {
             "name": "passlib",
@@ -4527,7 +4527,7 @@
           {
             "name": "phonenumbers",
             "purl": "",
-            "version": "9.0.44"
+            "version": "9.0.45"
           },
           {
             "name": "pickleshare",
@@ -4807,7 +4807,7 @@
           {
             "name": "sqlglot",
             "purl": "",
-            "version": "30.37.0"
+            "version": "30.39.0"
           },
           {
             "name": "sqlite3",
@@ -4917,12 +4917,12 @@
           {
             "name": "vobject",
             "purl": "",
-            "version": "0.9.10"
+            "version": "0.9.12"
           },
           {
             "name": "wcwidth",
             "purl": "",
-            "version": "0.9.5"
+            "version": "0.9.6"
           },
           {
             "name": "weasyprint",
