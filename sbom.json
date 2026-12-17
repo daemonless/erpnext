@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-16T22:35:32Z",
+  "generated": "2026-12-17T13:15:43Z",
   "image": "erpnext",
   "tags": {
     "latest": {
-      "app_version": "15.129.1",
+      "app_version": "15.129.2",
       "arch": "amd64",
-      "generated": "2026-12-16T22:30:21Z",
+      "generated": "2026-12-17T13:11:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4229,7 +4229,7 @@
           {
             "name": "erpnext",
             "purl": "",
-            "version": "15.129.1"
+            "version": "15.129.2"
           },
           {
             "name": "et_xmlfile",
@@ -4484,7 +4484,7 @@
           {
             "name": "opentelemetry-api",
             "purl": "",
-            "version": "1.46.1"
+            "version": "1.46.2"
           },
           {
             "name": "packaging",
