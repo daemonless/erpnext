@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T15:24:54Z",
+  "generated": "2026-12-25T00:12:13Z",
   "image": "erpnext",
   "tags": {
     "latest": {
-      "app_version": "15.129.4",
+      "app_version": "15.129.5",
       "arch": "amd64",
-      "generated": "2026-12-24T15:20:46Z",
+      "generated": "2026-12-25T00:07:54Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4229,7 +4229,7 @@
           {
             "name": "erpnext",
             "purl": "",
-            "version": "15.129.4"
+            "version": "15.129.5"
           },
           {
             "name": "et_xmlfile",
