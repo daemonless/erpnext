@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1-latest
+ARG BASE_VERSION=15-latest
 
 ARG FRAPPE_BRANCH=version-15
 ARG ERPNEXT_BRANCH=version-15
@@ -19,7 +19,7 @@ ARG BENCH_DIR
 
 # frappe v15 pins Pillow~=12.3.0, cryptography~=50.0.0 and WeasyPrint==69.0;
 # only the latest pkg branch carries those exact versions (quarterly is 11.3 /
-# 48.0 / 61.2), hence BASE_VERSION=15.1-latest.
+# 48.0 / 61.2), hence BASE_VERSION=15-latest.
 RUN pkg update && \
     pkg install -y \
       python3 py312-pip py312-setuptools py312-wheel \
