@@ -11,6 +11,9 @@ x-daemonless:
   user: "bsd"
   mlock: false
   community: "Discord:https://discord.gg/Kb9tkhecZT"
+  login:
+    user: "Administrator"
+    password: "${ADMIN_PASSWORD}"
   # erpnext is the one people open; mariadb and redis stay on the stack's
   # private network, where erpnext finds them by the names fjord puts in
   # DB_HOST and REDIS_HOSTNAME (127.0.0.1 on host networking).
