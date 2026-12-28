@@ -3,7 +3,7 @@ name: erpnext
 x-daemonless:
   title: "ERPNext"
   icon: ":material-office-building:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Open source ERP: accounting, inventory, manufacturing, CRM, HR and projects, built on the Frappe framework."
   upstream_url: "https://github.com/frappe/erpnext"
   web_url: "https://erpnext.com/"
@@ -41,7 +41,6 @@ x-daemonless:
           redis_data: /config
 
   docs:
-    manual: true
     env:
       PUID: "User ID for the application process"
       PGID: "Group ID for the application process"
@@ -68,7 +67,6 @@ x-daemonless:
       DB_ROOT_PASSWORD:
         desc: "MariaDB root password, used once to create the site's database and user. Must match the database's own root password. Required on first run only."
         level: primary
-      DB_HOST: "MariaDB host (localhost with host networking)"
       DB_PORT: "MariaDB port"
       DB_ROOT_USER:
         desc: "MariaDB superuser used to create the site database"
